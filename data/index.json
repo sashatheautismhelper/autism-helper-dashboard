@@ -1,5 +1,9 @@
 [
   {
+    "file": "data/weeks/2026-11-28.json",
+    "label": "Nov 22 – Nov 28, 2026"
+  },
+  {
     "file": "data/weeks/2026-11-27.json",
     "label": "Nov 21 – Nov 27, 2026"
   },
@@ -202,9 +206,5 @@
   {
     "file": "data/weeks/2026-10-08.json",
     "label": "Oct 2 – Oct 8, 2026"
-  },
-  {
-    "file": "data/weeks/2026-10-07.json",
-    "label": "Oct 1 – Oct 7, 2026"
   }
 ]
