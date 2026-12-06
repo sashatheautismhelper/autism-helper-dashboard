@@ -1,32 +1,32 @@
 {
   "meta": {
-    "week": "2026-11-28/2026-12-04",
-    "weekLabel": "Nov 28 – Dec 4, 2026",
-    "generatedAt": "2026-12-05T12:56:11.630Z",
+    "week": "2026-11-29/2026-12-05",
+    "weekLabel": "Nov 29 – Dec 5, 2026",
+    "generatedAt": "2026-12-06T12:53:34.290Z",
     "source": "meta-graph-api + youtube-data+analytics-api + apify",
     "windowType": "trailing-7-days"
   },
   "overview": {
     "totals": {
-      "followers": 500976,
-      "followersDelta": 1152,
-      "engagements": 6055,
-      "engagementsDeltaPct": 2093.8,
-      "posts": 22,
-      "postsDelta": 18,
+      "followers": 501143,
+      "followersDelta": 946,
+      "engagements": 4998,
+      "engagementsDeltaPct": 1092.8,
+      "posts": 21,
+      "postsDelta": 17,
       "topPlatform": "Tiktok"
     },
     "platformSummary": [
       {
         "name": "Instagram",
-        "followers": 137250,
+        "followers": 137275,
         "followersDelta": 0,
         "topFormat": "—"
       },
       {
         "name": "Facebook",
-        "followers": 37726,
-        "followersDelta": 252,
+        "followers": 37768,
+        "followersDelta": 246,
         "topFormat": "Video"
       },
       {
@@ -37,8 +37,8 @@
       },
       {
         "name": "Tiktok",
-        "followers": 56500,
-        "followersDelta": 800,
+        "followers": 56600,
+        "followersDelta": 600,
         "topFormat": "—"
       },
       {
@@ -58,10 +58,10 @@
       ],
       "data": [
         0,
-        296,
+        362,
         0,
-        5326,
-        433
+        4177,
+        459
       ],
       "colors": [
         "#E4405F",
@@ -80,16 +80,16 @@
         {
           "label": "Instagram",
           "data": [
-            137250,
-            137250
+            137275,
+            137275
           ],
           "color": "#E4405F"
         },
         {
           "label": "Facebook",
           "data": [
-            37474,
-            37726
+            37522,
+            37768
           ],
           "color": "#1877F2"
         },
@@ -104,8 +104,8 @@
         {
           "label": "Tiktok",
           "data": [
-            55700,
-            56500
+            56000,
+            56600
           ],
           "color": "#111"
         },
@@ -126,7 +126,7 @@
         "date": "Dec 3",
         "format": "Video",
         "views": 0,
-        "engagements": 177
+        "engagements": 196
       },
       {
         "title": "ASSESS to learn more! Completing ABLLS-R or VB-MAPP assessments throughout the s",
@@ -141,8 +141,16 @@
         "platform": "Tiktok",
         "date": "Dec 3",
         "format": "0:25",
-        "views": 1012,
-        "engagements": 39
+        "views": 1291,
+        "engagements": 51
+      },
+      {
+        "title": "An update 🧡",
+        "platform": "Facebook",
+        "date": "Dec 5",
+        "format": "Photo",
+        "views": 0,
+        "engagements": 40
       },
       {
         "title": "Add seasonal skill practice with 12 Christmas-themed file folder activities. SAN",
@@ -150,38 +158,30 @@
         "date": "Dec 3",
         "format": "Photo",
         "views": 0,
-        "engagements": 29
-      },
-      {
-        "title": "Stock up on these teacher favorites for 25% off this weekend! Plus, when you spe",
-        "platform": "Tiktok",
-        "date": "Nov 28",
-        "format": "0:09",
-        "views": 1028,
-        "engagements": 28
-      },
-      {
-        "title": "Save 25% storewide through Monday, including courses and toolkits. No code neede",
-        "platform": "Tiktok",
-        "date": "Nov 28",
-        "format": "0:11",
-        "views": 900,
-        "engagements": 18
-      },
-      {
-        "title": "25% off storewide ends tomorrow! Spend $75 and get a free Life Skills Matching W",
-        "platform": "Tiktok",
-        "date": "Nov 29",
-        "format": "0:09",
-        "views": 501,
-        "engagements": 17
+        "engagements": 36
       },
       {
         "title": "Visual Necklaces change the game because they go wherever you do! \n\nGet the set ",
         "platform": "Tiktok",
         "date": "Nov 30",
         "format": "0:07",
-        "views": 621,
+        "views": 944,
+        "engagements": 31
+      },
+      {
+        "title": "25% off storewide ends tomorrow! Spend $75 and get a free Life Skills Matching W",
+        "platform": "Tiktok",
+        "date": "Nov 29",
+        "format": "0:09",
+        "views": 510,
+        "engagements": 19
+      },
+      {
+        "title": "50% off Errorless Work Tasks for a few more hours! Code CYBER50 at checkout! \n\nP",
+        "platform": "Tiktok",
+        "date": "Nov 30",
+        "format": "0:12",
+        "views": 466,
         "engagements": 16
       },
       {
@@ -193,11 +193,11 @@
         "engagements": 12
       },
       {
-        "title": "Free Life Skills Matching Weekly Workbooks when you spend $75 before the sale en",
+        "title": "Differentiating for every learner takes a lot of work that often goes unseen. Ke",
         "platform": "Tiktok",
         "date": "Dec 1",
-        "format": "—",
-        "views": 414,
+        "format": "0:26",
+        "views": 524,
         "engagements": 10
       }
     ],
@@ -206,7 +206,7 @@
         "headline": "Pinterest is leading growth",
         "bullets": [
           "<strong>Pinterest</strong> added 215,000 followers — our fastest grower this week.",
-          "<strong>0:09</strong> is the highest-engaging format this week across all platforms."
+          "<strong>0:25</strong> is the highest-engaging format this week across all platforms."
         ]
       },
       "pivot": {
@@ -219,7 +219,7 @@
         "headline": "Next 2 weeks — cross-platform priorities",
         "bullets": [
           "Double down on <strong>Pinterest</strong> — ride the wave.",
-          "Produce more <strong>0:09</strong> content across platforms.",
+          "Produce more <strong>0:25</strong> content across platforms.",
           "Cross-promote top-performing content between platforms (e.g., TikTok → Reel → Short)."
         ]
       }
@@ -229,7 +229,7 @@
     "kpis": [
       {
         "label": "Followers",
-        "value": 137250,
+        "value": 137275,
         "delta": 0
       },
       {
@@ -259,8 +259,8 @@
         {
           "label": "Followers",
           "data": [
-            137250,
-            137250
+            137275,
+            137275
           ],
           "color": "#E4405F"
         }
@@ -296,30 +296,30 @@
     "trafficSources": null,
     "deviceTypes": null,
     "watchTime": null,
-    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Saturday, 05-Dec-26 04:54:11 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Af4gR4uukMTjBrGdUaMJVi2\"}}"
+    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Sunday, 06-Dec-26 04:51:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AuDbHsHTAGQNePydcrP_Npc\"}}"
   },
   "facebook": {
     "kpis": [
       {
         "label": "Followers",
-        "value": 37726,
-        "delta": 252
+        "value": 37768,
+        "delta": 246
       },
       {
         "label": "Posts This Week",
-        "value": 10,
-        "delta": 6
+        "value": 11,
+        "delta": 7
       },
       {
         "label": "Total Reactions",
-        "value": 114,
-        "delta": 8.6,
+        "value": 148,
+        "delta": -9.2,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Shares",
-        "value": 26,
-        "delta": 18.2,
+        "value": 39,
+        "delta": 30,
         "deltaSuffix": "%"
       }
     ],
@@ -332,8 +332,8 @@
         {
           "label": "Followers",
           "data": [
-            37474,
-            37726
+            37522,
+            37768
           ],
           "color": "#1877F2"
         }
@@ -344,18 +344,18 @@
         "title": "TRACE to learn more! Help your learners build, match, and trace their letters & ",
         "date": "Dec 3",
         "format": "Video",
-        "reactions": 73,
-        "comments": 94,
+        "reactions": 82,
+        "comments": 104,
         "shares": 10,
         "reactionBreakdown": {
-          "like": 66,
-          "love": 7,
+          "like": 73,
+          "love": 9,
           "haha": 0,
           "wow": 0,
           "sad": 0,
           "angry": 0
         },
-        "engagements": 177
+        "engagements": 196
       },
       {
         "title": "ASSESS to learn more! Completing ABLLS-R or VB-MAPP assessments throughout the s",
@@ -375,21 +375,38 @@
         "engagements": 66
       },
       {
+        "title": "An update 🧡",
+        "date": "Dec 5",
+        "format": "Photo",
+        "reactions": 21,
+        "comments": 7,
+        "shares": 12,
+        "reactionBreakdown": {
+          "like": 16,
+          "love": 0,
+          "haha": 0,
+          "wow": 4,
+          "sad": 1,
+          "angry": 0
+        },
+        "engagements": 40
+      },
+      {
         "title": "Add seasonal skill practice with 12 Christmas-themed file folder activities. SAN",
         "date": "Dec 3",
         "format": "Photo",
-        "reactions": 9,
-        "comments": 17,
-        "shares": 3,
+        "reactions": 13,
+        "comments": 19,
+        "shares": 4,
         "reactionBreakdown": {
-          "like": 7,
-          "love": 2,
+          "like": 10,
+          "love": 3,
           "haha": 0,
           "wow": 0,
           "sad": 0,
           "angry": 0
         },
-        "engagements": 29
+        "engagements": 36
       },
       {
         "title": "Doorbuster: 50% Off Errorless Work Tasks from 6 am-12 PM CST, ERRORLESS to grab ",
@@ -458,43 +475,27 @@
           "angry": 0
         },
         "engagements": 0
-      },
-      {
-        "title": "Most teachers have seen a behavior intervention plan that looked great on paper ",
-        "date": "Nov 30",
-        "format": "Photo",
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reactionBreakdown": {
-          "like": 0,
-          "love": 0,
-          "haha": 0,
-          "wow": 0,
-          "sad": 0,
-          "angry": 0
-        },
-        "engagements": 0
       }
     ],
     "insights": {
       "working": {
         "headline": "Audience is growing",
         "bullets": [
-          "<strong>252 net new followers</strong> this week.",
+          "<strong>246 net new followers</strong> this week.",
           "Top post: \"<strong>TRACE to learn more! Help your learners build, match, and trace their letters & </strong>\" (Video) drove the most engagement."
         ]
       },
       "pivot": {
-        "headline": "Small tweaks to try",
+        "headline": "Engagement dipped week-over-week",
         "bullets": [
-          "One post drove 60% of this week's engagement — concentration risk. Spread the bets."
+          "Total engagement down <strong>14%</strong>. Investigate posting cadence and formats.",
+          "One post drove 54% of this week's engagement — concentration risk. Spread the bets."
         ]
       },
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 66 engagements per post, <strong>371% above</strong> the next format.",
+          "More <strong>Video</strong> content — averaged 72 engagements per post, <strong>300% above</strong> the next format.",
           "Schedule your next post for <strong>Tue around 6 PM CT</strong> — historically your highest-engagement window (avg 285 engagements)."
         ]
       }
@@ -502,13 +503,13 @@
     "demographics": null,
     "demographicsNote": "Facebook Page demographic data was retired by Meta in 2024 (Graph API v18+). Instagram demographics above are a reasonable proxy for your overall Meta audience.",
     "followerChurn": {
-      "gained": 263363,
+      "gained": 263615,
       "lost": null,
       "lostNote": "Facebook doesn't expose unfollow counts via the Graph API. We report gains only.",
-      "net": 263363
+      "net": 263615
     },
     "actionFunnel": {
-      "pageViews": 2621,
+      "pageViews": 2629,
       "ctaClicks": 0,
       "note": "Facebook Page view / CTA click data may be unavailable if your Page hasn't enabled Professional Dashboard analytics."
     },
@@ -516,14 +517,14 @@
       {
         "format": "Video",
         "count": 3,
-        "avgEngagement": 66,
+        "avgEngagement": 72,
         "avgReach": 0,
         "avgViews": 0
       },
       {
         "format": "Photo",
-        "count": 7,
-        "avgEngagement": 14,
+        "count": 8,
+        "avgEngagement": 18,
         "avgReach": 0,
         "avgViews": 0
       }
@@ -629,7 +630,7 @@
           null,
           null,
           null,
-          245,
+          256,
           0,
           10,
           null,
@@ -657,9 +658,9 @@
           null,
           null,
           null,
-          249,
+          246,
           4,
-          145,
+          151,
           18,
           18
         ],
@@ -705,14 +706,14 @@
           null,
           null,
           null,
-          60,
+          54,
           null,
           null,
           14,
           null,
           null,
           null,
-          10,
+          null,
           null
         ]
       ],
@@ -730,11 +731,11 @@
     },
     "stories": null,
     "reactionBreakdown": {
-      "like": 101,
-      "love": 13,
+      "like": 127,
+      "love": 16,
       "haha": 0,
-      "wow": 0,
-      "sad": 0,
+      "wow": 4,
+      "sad": 1,
       "angry": 0
     },
     "trafficSources": null,
@@ -819,23 +820,23 @@
     "kpis": [
       {
         "label": "Followers",
-        "value": 56500,
-        "delta": 800
+        "value": 56600,
+        "delta": 600
       },
       {
         "label": "Videos Posted",
-        "value": 8,
-        "delta": 8
+        "value": 6,
+        "delta": 6
       },
       {
         "label": "Total Views",
-        "value": 5326,
+        "value": 4177,
         "delta": null,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 145,
+        "value": 137,
         "delta": null,
         "deltaSuffix": "%"
       }
@@ -849,8 +850,8 @@
         {
           "label": "Followers",
           "data": [
-            55700,
-            56500
+            56000,
+            56600
           ],
           "color": "#111"
         }
@@ -858,47 +859,20 @@
     },
     "topPosts": [
       {
-        "title": "Stock up on these teacher favorites for 25% off this weekend! Plus, when you spe",
-        "date": "Nov 28",
-        "length": "0:09",
-        "views": 1028,
-        "likes": 28,
-        "comments": 2,
-        "shares": 1
-      },
-      {
         "title": "How I Created Amelia’s Matching Book ✂️\n\n#specialeducation #specialeducationteac",
         "date": "Dec 3",
         "length": "0:25",
-        "views": 1012,
-        "likes": 39,
+        "views": 1291,
+        "likes": 51,
         "comments": 0,
-        "shares": 1
-      },
-      {
-        "title": "Save 25% storewide through Monday, including courses and toolkits. No code neede",
-        "date": "Nov 28",
-        "length": "0:11",
-        "views": 900,
-        "likes": 18,
-        "comments": 1,
-        "shares": 0
+        "shares": 3
       },
       {
         "title": "Visual Necklaces change the game because they go wherever you do! \n\nGet the set ",
         "date": "Nov 30",
         "length": "0:07",
-        "views": 621,
-        "likes": 16,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "title": "25% off storewide ends tomorrow! Spend $75 and get a free Life Skills Matching W",
-        "date": "Nov 29",
-        "length": "0:09",
-        "views": 501,
-        "likes": 17,
+        "views": 944,
+        "likes": 31,
         "comments": 0,
         "shares": 0
       },
@@ -906,17 +880,17 @@
         "title": "Differentiating for every learner takes a lot of work that often goes unseen. Ke",
         "date": "Dec 1",
         "length": "0:26",
-        "views": 493,
-        "likes": 7,
+        "views": 524,
+        "likes": 10,
         "comments": 0,
         "shares": 0
       },
       {
-        "title": "Free Life Skills Matching Weekly Workbooks when you spend $75 before the sale en",
-        "date": "Dec 1",
-        "length": "—",
-        "views": 414,
-        "likes": 10,
+        "title": "25% off storewide ends tomorrow! Spend $75 and get a free Life Skills Matching W",
+        "date": "Nov 29",
+        "length": "0:09",
+        "views": 510,
+        "likes": 19,
         "comments": 0,
         "shares": 0
       },
@@ -924,18 +898,27 @@
         "title": "50% off Errorless Work Tasks for a few more hours! Code CYBER50 at checkout! \n\nP",
         "date": "Nov 30",
         "length": "0:12",
-        "views": 357,
-        "likes": 10,
+        "views": 466,
+        "likes": 16,
         "comments": 1,
         "shares": 1
+      },
+      {
+        "title": "Free Life Skills Matching Weekly Workbooks when you spend $75 before the sale en",
+        "date": "Dec 1",
+        "length": "—",
+        "views": 442,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
       }
     ],
     "insights": {
       "working": {
         "headline": "Audience is growing",
         "bullets": [
-          "<strong>800 net new followers</strong> this week.",
-          "Top post: \"<strong>Stock up on these teacher favorites for 25% off this weekend! Plus, when you spe</strong>\" (0:09) drove the most engagement."
+          "<strong>600 net new followers</strong> this week.",
+          "Top post: \"<strong>How I Created Amelia’s Matching Book ✂️\n\n#specialeducation #specialeducationteac</strong>\" (0:25) drove the most engagement."
         ]
       },
       "pivot": {
@@ -947,8 +930,8 @@
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>0:09</strong> content — highest engagement this week.",
-          "More <strong>0:25</strong> content — highest engagement this week."
+          "More <strong>0:25</strong> content — highest engagement this week.",
+          "More <strong>0:07</strong> content — highest engagement this week."
         ]
       }
     },
@@ -979,13 +962,13 @@
       },
       {
         "label": "Total Views",
-        "value": 828,
+        "value": 921,
         "delta": null,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 5,
+        "value": 8,
         "delta": null,
         "deltaSuffix": "%"
       }
@@ -1015,10 +998,10 @@
         "format": "Video",
         "length": "1:08",
         "durationSec": 68,
-        "views": 89,
-        "likes": 2,
+        "views": 143,
+        "likes": 5,
         "comments": 1,
-        "engagements": 3,
+        "engagements": 6,
         "watchMinutes": null,
         "watchTimeMinutes": null,
         "averageViewDurationSec": null,
@@ -1035,7 +1018,7 @@
         "format": "Short",
         "length": "0:08",
         "durationSec": 8,
-        "views": 312,
+        "views": 328,
         "likes": 3,
         "comments": 0,
         "engagements": 3,
@@ -1055,7 +1038,7 @@
         "format": "Short",
         "length": "0:10",
         "durationSec": 10,
-        "views": 148,
+        "views": 163,
         "likes": 0,
         "comments": 0,
         "engagements": 0,
@@ -1075,7 +1058,7 @@
         "format": "Short",
         "length": "0:10",
         "durationSec": 10,
-        "views": 279,
+        "views": 287,
         "likes": 0,
         "comments": 0,
         "engagements": 0,
@@ -1105,7 +1088,7 @@
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 29 engagements per post, <strong>142% above</strong> the next format.",
+          "More <strong>Video</strong> content — averaged 30 engagements per post, <strong>150% above</strong> the next format.",
           "Schedule your next post for <strong>Wed around 9 AM CT</strong> — historically your highest-engagement window (avg 35 engagements)."
         ]
       }
@@ -1118,17 +1101,17 @@
       {
         "format": "Video",
         "count": 8,
-        "avgEngagement": 29,
-        "avgReach": 1243,
-        "avgViews": 1243,
+        "avgEngagement": 30,
+        "avgReach": 1251,
+        "avgViews": 1251,
         "avgWatchMinutes": null
       },
       {
         "format": "Short",
         "count": 42,
         "avgEngagement": 12,
-        "avgReach": 838,
-        "avgViews": 838,
+        "avgReach": 839,
+        "avgViews": 839,
         "avgWatchMinutes": null
       }
     ],
@@ -1285,7 +1268,7 @@
           null,
           13,
           18,
-          10,
+          11,
           null,
           null,
           14,
