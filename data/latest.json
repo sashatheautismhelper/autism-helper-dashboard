@@ -1,19 +1,19 @@
 {
   "meta": {
-    "week": "2026-12-08/2026-12-14",
-    "weekLabel": "Dec 8 – Dec 14, 2026",
-    "generatedAt": "2026-12-16T00:00:26.602Z",
+    "week": "2026-12-09/2026-12-15",
+    "weekLabel": "Dec 9 – Dec 15, 2026",
+    "generatedAt": "2026-12-16T15:03:04.205Z",
     "source": "meta-graph-api + youtube-data+analytics-api + apify",
     "windowType": "trailing-7-days"
   },
   "overview": {
     "totals": {
-      "followers": 501710,
-      "followersDelta": 450,
-      "engagements": 16051,
-      "engagementsDeltaPct": 339.3,
-      "posts": 20,
-      "postsDelta": 8,
+      "followers": 501724,
+      "followersDelta": 444,
+      "engagements": 17494,
+      "engagementsDeltaPct": 548.6,
+      "posts": 21,
+      "postsDelta": 12,
       "topPlatform": "Tiktok"
     },
     "platformSummary": [
@@ -25,8 +25,8 @@
       },
       {
         "name": "Facebook",
-        "followers": 38000,
-        "followersDelta": 150,
+        "followers": 38014,
+        "followersDelta": 144,
         "topFormat": "Video"
       },
       {
@@ -58,10 +58,10 @@
       ],
       "data": [
         0,
-        216,
+        227,
         0,
-        15803,
-        32
+        17232,
+        35
       ],
       "colors": [
         "#E4405F",
@@ -88,8 +88,8 @@
         {
           "label": "Facebook",
           "data": [
-            37850,
-            38000
+            37870,
+            38014
           ],
           "color": "#1877F2"
         },
@@ -125,8 +125,8 @@
         "platform": "Tiktok",
         "date": "Dec 10",
         "format": "1:17",
-        "views": 10300,
-        "engagements": 635
+        "views": 10400,
+        "engagements": 640
       },
       {
         "title": "No email. No warning. No broken rules. Just 14 years of resources for your stude",
@@ -134,22 +134,22 @@
         "date": "Dec 9",
         "format": "Video",
         "views": 0,
-        "engagements": 175
+        "engagements": 176
       },
       {
         "title": "How to Transfer Your TPT Purchases to our shop! ✨\n\nIt only takes a minute and we",
         "platform": "Tiktok",
         "date": "Dec 14",
         "format": "0:40",
-        "views": 2595,
-        "engagements": 91
+        "views": 3173,
+        "engagements": 108
       },
       {
         "title": "An update from our team 🧡",
         "platform": "Tiktok",
         "date": "Dec 9",
         "format": "—",
-        "views": 2085,
+        "views": 2127,
         "engagements": 54
       },
       {
@@ -161,44 +161,44 @@
         "engagements": 27
       },
       {
-        "title": "Season of Giving is here!\n\nWe are funding Donros Choose Projects or Autism Helpe",
+        "title": "We’re not going anywhere, and neither are your resources! 💙 \n\nTransfer your eli",
         "platform": "Tiktok",
-        "date": "Dec 12",
-        "format": "0:12",
-        "views": 434,
-        "engagements": 13
+        "date": "Dec 15",
+        "format": "0:46",
+        "views": 655,
+        "engagements": 20
+      },
+      {
+        "title": "We got dumped by TPT, but we’re still thriving!",
+        "platform": "Facebook",
+        "date": "Dec 15",
+        "format": "Video",
+        "views": 0,
+        "engagements": 16
       },
       {
         "title": "12 Low-Prep Christmas Activities for Special Education Classrooms",
         "platform": "Youtube",
         "date": "Dec 11",
         "format": "Video",
-        "views": 348,
-        "engagements": 13
+        "views": 369,
+        "engagements": 15
+      },
+      {
+        "title": "Season of Giving is here!\n\nWe are funding Donros Choose Projects or Autism Helpe",
+        "platform": "Tiktok",
+        "date": "Dec 12",
+        "format": "0:12",
+        "views": 451,
+        "engagements": 14
       },
       {
         "title": "This weekend, TPT closed 300 shops, including ours.\nWe know how unsettling it ca",
         "platform": "Tiktok",
         "date": "Dec 9",
         "format": "—",
-        "views": 389,
+        "views": 426,
         "engagements": 10
-      },
-      {
-        "title": "An Important Update from The Autism Helper",
-        "platform": "Youtube",
-        "date": "Dec 9",
-        "format": "Video",
-        "views": 379,
-        "engagements": 9
-      },
-      {
-        "title": "Shape Adapted Book Series",
-        "platform": "Youtube",
-        "date": "Dec 11",
-        "format": "Short",
-        "views": 141,
-        "engagements": 4
       }
     ],
     "insights": {
@@ -296,30 +296,30 @@
     "trafficSources": null,
     "deviceTypes": null,
     "watchTime": null,
-    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Tuesday, 15-Dec-26 15:59:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAo-GJ-Me55nzxUOeibERC8\"}}"
+    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Wednesday, 16-Dec-26 07:02:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQViOrTaSjYkDbP4UBd-V-s\"}}"
   },
   "facebook": {
     "kpis": [
       {
         "label": "Followers",
-        "value": 38000,
-        "delta": 150
+        "value": 38014,
+        "delta": 144
       },
       {
         "label": "Posts This Week",
         "value": 10,
-        "delta": 5
+        "delta": 6
       },
       {
         "label": "Total Reactions",
-        "value": 113,
-        "delta": -25.7,
+        "value": 121,
+        "delta": -27.1,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Shares",
-        "value": 9,
-        "delta": -75,
+        "value": 10,
+        "delta": -73,
         "deltaSuffix": "%"
       }
     ],
@@ -332,8 +332,8 @@
         {
           "label": "Followers",
           "data": [
-            37850,
-            38000
+            37870,
+            38014
           ],
           "color": "#1877F2"
         }
@@ -346,7 +346,7 @@
         "format": "Video",
         "reactions": 97,
         "comments": 72,
-        "shares": 6,
+        "shares": 7,
         "reactionBreakdown": {
           "like": 90,
           "love": 4,
@@ -355,7 +355,7 @@
           "sad": 1,
           "angry": 0
         },
-        "engagements": 175
+        "engagements": 176
       },
       {
         "title": "GIVING26 to enter! ",
@@ -373,6 +373,23 @@
           "angry": 0
         },
         "engagements": 27
+      },
+      {
+        "title": "We got dumped by TPT, but we’re still thriving!",
+        "date": "Dec 15",
+        "format": "Video",
+        "reactions": 12,
+        "comments": 4,
+        "shares": 0,
+        "reactionBreakdown": {
+          "like": 7,
+          "love": 2,
+          "haha": 0,
+          "wow": 0,
+          "sad": 3,
+          "angry": 0
+        },
+        "engagements": 16
       },
       {
         "title": "Already purchased The Autism Helper resources on TPT? Transfer them to our shop ",
@@ -401,40 +418,6 @@
         "reactionBreakdown": {
           "like": 2,
           "love": 0,
-          "haha": 0,
-          "wow": 0,
-          "sad": 0,
-          "angry": 0
-        },
-        "engagements": 3
-      },
-      {
-        "title": "Special education teachers go above and beyond to give their students the materi",
-        "date": "Dec 8",
-        "format": "Video",
-        "reactions": 3,
-        "comments": 0,
-        "shares": 0,
-        "reactionBreakdown": {
-          "like": 3,
-          "love": 0,
-          "haha": 0,
-          "wow": 0,
-          "sad": 0,
-          "angry": 0
-        },
-        "engagements": 3
-      },
-      {
-        "title": "Season of Giving is here! December in special ed means holiday assemblies, sched",
-        "date": "Dec 8",
-        "format": "Photo",
-        "reactions": 1,
-        "comments": 2,
-        "shares": 0,
-        "reactionBreakdown": {
-          "like": 0,
-          "love": 1,
           "haha": 0,
           "wow": 0,
           "sad": 0,
@@ -475,27 +458,44 @@
           "angry": 0
         },
         "engagements": 1
+      },
+      {
+        "title": "Take a look inside Grace's kindergarten self-contained autism classroom, highlig",
+        "date": "Dec 15",
+        "format": "Photo",
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "reactionBreakdown": {
+          "like": 0,
+          "love": 0,
+          "haha": 0,
+          "wow": 0,
+          "sad": 0,
+          "angry": 0
+        },
+        "engagements": 0
       }
     ],
     "insights": {
       "working": {
         "headline": "Audience is growing",
         "bullets": [
-          "<strong>150 net new followers</strong> this week.",
+          "<strong>144 net new followers</strong> this week.",
           "Top post: \"<strong>No email. No warning. No broken rules. Just 14 years of resources for your stude</strong>\" (Video) drove the most engagement."
         ]
       },
       "pivot": {
         "headline": "Engagement dipped week-over-week",
         "bullets": [
-          "Total engagement down <strong>36%</strong>. Investigate posting cadence and formats.",
-          "One post drove 81% of this week's engagement — concentration risk. Spread the bets."
+          "Total engagement down <strong>37%</strong>. Investigate posting cadence and formats.",
+          "One post drove 78% of this week's engagement — concentration risk. Spread the bets."
         ]
       },
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 42 engagements per post, <strong>4100% above</strong> the next format.",
+          "More <strong>Video</strong> content — averaged 45 engagements per post, <strong>4400% above</strong> the next format.",
           "Schedule your next post for <strong>Wed around 12 PM CT</strong> — historically your highest-engagement window (avg 287 engagements)."
         ]
       }
@@ -503,13 +503,13 @@
     "demographics": null,
     "demographicsNote": "Facebook Page demographic data was retired by Meta in 2024 (Graph API v18+). Instagram demographics above are a reasonable proxy for your overall Meta audience.",
     "followerChurn": {
-      "gained": 265588,
+      "gained": 265725,
       "lost": null,
       "lostNote": "Facebook doesn't expose unfollow counts via the Graph API. We report gains only.",
-      "net": 265588
+      "net": 265725
     },
     "actionFunnel": {
-      "pageViews": 2004,
+      "pageViews": 1942,
       "ctaClicks": 0,
       "note": "Facebook Page view / CTA click data may be unavailable if your Page hasn't enabled Professional Dashboard analytics."
     },
@@ -517,7 +517,7 @@
       {
         "format": "Video",
         "count": 5,
-        "avgEngagement": 42,
+        "avgEngagement": 45,
         "avgReach": 0,
         "avgViews": 0
       },
@@ -589,7 +589,6 @@
         [
           3,
           null,
-          25,
           null,
           null,
           null,
@@ -603,14 +602,15 @@
           null,
           null,
           null,
-          231,
+          0,
+          232,
           null,
           null,
           null,
-          2,
+          3,
           4,
           null,
-          null
+          16
         ],
         [
           null,
@@ -636,7 +636,7 @@
           null,
           3,
           5,
-          175
+          176
         ],
         [
           null,
@@ -658,7 +658,7 @@
           null,
           null,
           null,
-          125,
+          123,
           3,
           173,
           14,
@@ -731,11 +731,11 @@
     },
     "stories": null,
     "reactionBreakdown": {
-      "like": 103,
-      "love": 7,
+      "like": 107,
+      "love": 8,
       "haha": 0,
       "wow": 2,
-      "sad": 1,
+      "sad": 4,
       "angry": 0
     },
     "trafficSources": null,
@@ -825,19 +825,19 @@
       },
       {
         "label": "Videos Posted",
-        "value": 5,
-        "delta": 2
+        "value": 6,
+        "delta": 5
       },
       {
         "label": "Total Views",
-        "value": 15803,
-        "delta": 406.3,
+        "value": 17232,
+        "delta": 707.9,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 803,
-        "delta": 719.4,
+        "value": 846,
+        "delta": 1013.2,
         "deltaSuffix": "%"
       }
     ],
@@ -862,8 +862,8 @@
         "title": "No email. No warning. No broken rules. Just 14 years of resources for your stude",
         "date": "Dec 10",
         "length": "1:17",
-        "views": 10300,
-        "likes": 635,
+        "views": 10400,
+        "likes": 640,
         "comments": 24,
         "shares": 62
       },
@@ -871,26 +871,35 @@
         "title": "How to Transfer Your TPT Purchases to our shop! ✨\n\nIt only takes a minute and we",
         "date": "Dec 14",
         "length": "0:40",
-        "views": 2595,
-        "likes": 91,
+        "views": 3173,
+        "likes": 108,
         "comments": 1,
-        "shares": 8
+        "shares": 13
       },
       {
         "title": "An update from our team 🧡",
         "date": "Dec 9",
         "length": "—",
-        "views": 2085,
+        "views": 2127,
         "likes": 54,
         "comments": 0,
         "shares": 3
       },
       {
+        "title": "We’re not going anywhere, and neither are your resources! 💙 \n\nTransfer your eli",
+        "date": "Dec 15",
+        "length": "0:46",
+        "views": 655,
+        "likes": 20,
+        "comments": 6,
+        "shares": 1
+      },
+      {
         "title": "Season of Giving is here!\n\nWe are funding Donros Choose Projects or Autism Helpe",
         "date": "Dec 12",
         "length": "0:12",
-        "views": 434,
-        "likes": 13,
+        "views": 451,
+        "likes": 14,
         "comments": 0,
         "shares": 0
       },
@@ -898,7 +907,7 @@
         "title": "This weekend, TPT closed 300 shops, including ours.\nWe know how unsettling it ca",
         "date": "Dec 9",
         "length": "—",
-        "views": 389,
+        "views": 426,
         "likes": 10,
         "comments": 0,
         "shares": 0
@@ -910,7 +919,7 @@
         "bullets": [
           "<strong>200 net new followers</strong> this week.",
           "Top post: \"<strong>No email. No warning. No broken rules. Just 14 years of resources for your stude</strong>\" (1:17) drove the most engagement.",
-          "Engagement volume up <strong>406%</strong> vs last week — momentum building."
+          "Engagement volume up <strong>708%</strong> vs last week — momentum building."
         ]
       },
       "pivot": {
@@ -954,14 +963,14 @@
       },
       {
         "label": "Total Views",
-        "value": 1302,
-        "delta": 61.5,
+        "value": 1147,
+        "delta": 70.7,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 27,
-        "delta": 68.8,
+        "value": 28,
+        "delta": 75,
         "deltaSuffix": "%"
       }
     ],
@@ -990,10 +999,10 @@
         "format": "Video",
         "length": "6:09",
         "durationSec": 369,
-        "views": 348,
+        "views": 369,
         "likes": 8,
-        "comments": 5,
-        "engagements": 13,
+        "comments": 7,
+        "engagements": 15,
         "watchMinutes": null,
         "watchTimeMinutes": null,
         "averageViewDurationSec": null,
@@ -1010,7 +1019,7 @@
         "format": "Video",
         "length": "1:48",
         "durationSec": 108,
-        "views": 379,
+        "views": 380,
         "likes": 9,
         "comments": 0,
         "engagements": 9,
@@ -1023,6 +1032,26 @@
         "thumbnail": "https://i.ytimg.com/vi/watBYGByfNk/hqdefault.jpg"
       },
       {
+        "id": "evaUeFA15kM",
+        "title": "Errorless Matching Task Box",
+        "date": "Dec 15",
+        "timestamp": "2026-12-15T17:15:27Z",
+        "format": "Short",
+        "length": "0:58",
+        "durationSec": 58,
+        "views": 127,
+        "likes": 5,
+        "comments": 0,
+        "engagements": 5,
+        "watchMinutes": null,
+        "watchTimeMinutes": null,
+        "averageViewDurationSec": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "url": "https://www.youtube.com/watch?v=evaUeFA15kM",
+        "thumbnail": "https://i.ytimg.com/vi/evaUeFA15kM/hqdefault.jpg"
+      },
+      {
         "id": "UkPW-k6SFAI",
         "title": "Shape Adapted Book Series",
         "date": "Dec 11",
@@ -1030,7 +1059,7 @@
         "format": "Short",
         "length": "0:36",
         "durationSec": 36,
-        "views": 141,
+        "views": 145,
         "likes": 4,
         "comments": 0,
         "engagements": 4,
@@ -1043,26 +1072,6 @@
         "thumbnail": "https://i.ytimg.com/vi/UkPW-k6SFAI/hqdefault.jpg"
       },
       {
-        "id": "WabmFlVfy5M",
-        "title": "Errorless Work Tasks",
-        "date": "Dec 8",
-        "timestamp": "2026-12-08T17:15:27Z",
-        "format": "Short",
-        "length": "0:16",
-        "durationSec": 16,
-        "views": 309,
-        "likes": 4,
-        "comments": 0,
-        "engagements": 4,
-        "watchMinutes": null,
-        "watchTimeMinutes": null,
-        "averageViewDurationSec": null,
-        "averageViewPercentage": null,
-        "subscribersGained": null,
-        "url": "https://www.youtube.com/watch?v=WabmFlVfy5M",
-        "thumbnail": "https://i.ytimg.com/vi/WabmFlVfy5M/hqdefault.jpg"
-      },
-      {
         "id": "NZjU-4FTvYI",
         "title": "Let's Talk About Prompt Hierarchy",
         "date": "Dec 9",
@@ -1070,7 +1079,7 @@
         "format": "Short",
         "length": "0:53",
         "durationSec": 53,
-        "views": 125,
+        "views": 126,
         "likes": 2,
         "comments": 0,
         "engagements": 2,
@@ -1094,7 +1103,7 @@
       "pivot": {
         "headline": "Engagement dipped week-over-week",
         "bullets": [
-          "Total engagement down <strong>84%</strong>. Investigate posting cadence and formats."
+          "Total engagement down <strong>83%</strong>. Investigate posting cadence and formats."
         ]
       },
       "postMore": {
@@ -1114,16 +1123,16 @@
         "format": "Video",
         "count": 9,
         "avgEngagement": 25,
-        "avgReach": 1085,
-        "avgViews": 1085,
+        "avgReach": 1088,
+        "avgViews": 1088,
         "avgWatchMinutes": null
       },
       {
         "format": "Short",
         "count": 41,
         "avgEngagement": 11,
-        "avgReach": 794,
-        "avgViews": 794,
+        "avgReach": 797,
+        "avgViews": 797,
         "avgWatchMinutes": null
       }
     ],
@@ -1282,7 +1291,7 @@
           18,
           10,
           null,
-          13,
+          15,
           15,
           null,
           null,
