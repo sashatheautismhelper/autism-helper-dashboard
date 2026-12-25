@@ -1,32 +1,32 @@
 {
   "meta": {
-    "week": "2026-12-17/2026-12-23",
-    "weekLabel": "Dec 17 – Dec 23, 2026",
-    "generatedAt": "2026-12-24T11:09:14.030Z",
+    "week": "2026-12-18/2026-12-24",
+    "weekLabel": "Dec 18 – Dec 24, 2026",
+    "generatedAt": "2026-12-25T11:18:17.040Z",
     "source": "meta-graph-api + youtube-data+analytics-api + apify",
     "windowType": "trailing-7-days"
   },
   "overview": {
     "totals": {
-      "followers": 501986,
-      "followersDelta": 236,
-      "engagements": 41,
-      "engagementsDeltaPct": -99.7,
-      "posts": 11,
+      "followers": 502035,
+      "followersDelta": 234,
+      "engagements": 37,
+      "engagementsDeltaPct": -99.3,
+      "posts": 10,
       "postsDelta": -6,
       "topPlatform": "Facebook"
     },
     "platformSummary": [
       {
         "name": "Instagram",
-        "followers": 137319,
+        "followers": 137351,
         "followersDelta": 0,
         "topFormat": "—"
       },
       {
         "name": "Facebook",
-        "followers": 38167,
-        "followersDelta": 136,
+        "followers": 38184,
+        "followersDelta": 134,
         "topFormat": "Video"
       },
       {
@@ -58,10 +58,10 @@
       ],
       "data": [
         0,
-        26,
+        27,
         0,
         0,
-        15
+        10
       ],
       "colors": [
         "#E4405F",
@@ -80,16 +80,16 @@
         {
           "label": "Instagram",
           "data": [
-            137319,
-            137319
+            137351,
+            137351
           ],
           "color": "#E4405F"
         },
         {
           "label": "Facebook",
           "data": [
-            38031,
-            38167
+            38050,
+            38184
           ],
           "color": "#1877F2"
         },
@@ -126,15 +126,7 @@
         "date": "Dec 21",
         "format": "Video",
         "views": 0,
-        "engagements": 18
-      },
-      {
-        "title": "Errorless Tasks",
-        "platform": "Youtube",
-        "date": "Dec 17",
-        "format": "Short",
-        "views": 442,
-        "engagements": 7
+        "engagements": 19
       },
       {
         "title": "Whether you’re teaching at the interactive whiteboard, working in small groups, ",
@@ -145,11 +137,19 @@
         "engagements": 3
       },
       {
+        "title": "Build an engaging, age-appropriate morning routine with a differentiated MEETING",
+        "platform": "Facebook",
+        "date": "Dec 22",
+        "format": "Photo",
+        "views": 0,
+        "engagements": 3
+      },
+      {
         "title": "Independent Work Task Ideas",
         "platform": "Youtube",
         "date": "Dec 22",
         "format": "Short",
-        "views": 271,
+        "views": 299,
         "engagements": 3
       },
       {
@@ -161,11 +161,11 @@
         "engagements": 2
       },
       {
-        "title": "Build functional literacy across everyday HOUSEHOLD settings with a coordinated ",
-        "platform": "Facebook",
-        "date": "Dec 17",
-        "format": "Photo",
-        "views": 0,
+        "title": "Digital Matching Weekly Workbooks",
+        "platform": "Youtube",
+        "date": "Dec 24",
+        "format": "Short",
+        "views": 33,
         "engagements": 2
       },
       {
@@ -173,23 +173,15 @@
         "platform": "Youtube",
         "date": "Dec 23",
         "format": "Short",
-        "views": 48,
+        "views": 63,
         "engagements": 2
-      },
-      {
-        "title": "Build an engaging, age-appropriate morning routine with a differentiated MEETING",
-        "platform": "Facebook",
-        "date": "Dec 22",
-        "format": "Photo",
-        "views": 0,
-        "engagements": 1
       },
       {
         "title": "Professional Development Membership",
         "platform": "Youtube",
         "date": "Dec 21",
         "format": "Short",
-        "views": 300,
+        "views": 302,
         "engagements": 1
       },
       {
@@ -197,7 +189,15 @@
         "platform": "Youtube",
         "date": "Dec 21",
         "format": "Short",
-        "views": 126,
+        "views": 130,
+        "engagements": 1
+      },
+      {
+        "title": "The Autism Helper Shop",
+        "platform": "Youtube",
+        "date": "Dec 18",
+        "format": "Short",
+        "views": 161,
         "engagements": 1
       }
     ],
@@ -229,7 +229,7 @@
     "kpis": [
       {
         "label": "Followers",
-        "value": 137319,
+        "value": 137351,
         "delta": 0
       },
       {
@@ -259,8 +259,8 @@
         {
           "label": "Followers",
           "data": [
-            137319,
-            137319
+            137351,
+            137351
           ],
           "color": "#E4405F"
         }
@@ -296,24 +296,24 @@
     "trafficSources": null,
     "deviceTypes": null,
     "watchTime": null,
-    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Thursday, 24-Dec-26 03:09:03 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Am40i3gR97hfnvfiwMbnsyE\"}}"
+    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Friday, 25-Dec-26 03:18:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AcWkxHERWxQe3V5atGHzfed\"}}"
   },
   "facebook": {
     "kpis": [
       {
         "label": "Followers",
-        "value": 38167,
-        "delta": 136
+        "value": 38184,
+        "delta": 134
       },
       {
         "label": "Posts This Week",
-        "value": 5,
-        "delta": -4
+        "value": 4,
+        "delta": -3
       },
       {
         "label": "Total Reactions",
-        "value": 23,
-        "delta": -14.8,
+        "value": 24,
+        "delta": 26.3,
         "deltaSuffix": "%"
       },
       {
@@ -332,8 +332,8 @@
         {
           "label": "Followers",
           "data": [
-            38031,
-            38167
+            38050,
+            38184
           ],
           "color": "#1877F2"
         }
@@ -346,7 +346,7 @@
         "format": "Video",
         "reactions": 16,
         "comments": 0,
-        "shares": 2,
+        "shares": 3,
         "reactionBreakdown": {
           "like": 14,
           "love": 2,
@@ -355,7 +355,7 @@
           "sad": 0,
           "angry": 0
         },
-        "engagements": 18
+        "engagements": 19
       },
       {
         "title": "Whether you’re teaching at the interactive whiteboard, working in small groups, ",
@@ -367,6 +367,23 @@
         "reactionBreakdown": {
           "like": 2,
           "love": 1,
+          "haha": 0,
+          "wow": 0,
+          "sad": 0,
+          "angry": 0
+        },
+        "engagements": 3
+      },
+      {
+        "title": "Build an engaging, age-appropriate morning routine with a differentiated MEETING",
+        "date": "Dec 22",
+        "format": "Photo",
+        "reactions": 3,
+        "comments": 0,
+        "shares": 0,
+        "reactionBreakdown": {
+          "like": 3,
+          "love": 0,
           "haha": 0,
           "wow": 0,
           "sad": 0,
@@ -390,62 +407,27 @@
           "angry": 0
         },
         "engagements": 2
-      },
-      {
-        "title": "Build functional literacy across everyday HOUSEHOLD settings with a coordinated ",
-        "date": "Dec 17",
-        "format": "Photo",
-        "reactions": 1,
-        "comments": 0,
-        "shares": 1,
-        "reactionBreakdown": {
-          "like": 1,
-          "love": 0,
-          "haha": 0,
-          "wow": 0,
-          "sad": 0,
-          "angry": 0
-        },
-        "engagements": 2
-      },
-      {
-        "title": "Build an engaging, age-appropriate morning routine with a differentiated MEETING",
-        "date": "Dec 22",
-        "format": "Photo",
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reactionBreakdown": {
-          "like": 1,
-          "love": 0,
-          "haha": 0,
-          "wow": 0,
-          "sad": 0,
-          "angry": 0
-        },
-        "engagements": 1
       }
     ],
     "insights": {
       "working": {
         "headline": "Audience is growing",
         "bullets": [
-          "<strong>136 net new followers</strong> this week.",
+          "<strong>134 net new followers</strong> this week.",
           "Top post: \"<strong>Things I believe in 100% when it comes to special education. 💕</strong>\" (Video) drove the most engagement."
         ]
       },
       "pivot": {
-        "headline": "Engagement dipped week-over-week",
+        "headline": "Small tweaks to try",
         "bullets": [
-          "Total engagement down <strong>53%</strong>. Investigate posting cadence and formats.",
-          "Posting cadence dropped to <strong>5</strong> posts (from 8). Restore volume with evergreen re-posts.",
-          "One post drove 69% of this week's engagement — concentration risk. Spread the bets."
+          "Posting cadence dropped to <strong>4</strong> posts (from 7). Restore volume with evergreen re-posts.",
+          "One post drove 70% of this week's engagement — concentration risk. Spread the bets."
         ]
       },
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 8 engagements per post, <strong>300% above</strong> the next format.",
+          "More <strong>Video</strong> content — averaged 8 engagements per post, <strong>167% above</strong> the next format.",
           "Schedule your next post for <strong>Wed around 12 PM CT</strong> — historically your highest-engagement window (avg 287 engagements)."
         ]
       }
@@ -453,13 +435,13 @@
     "demographics": null,
     "demographicsNote": "Facebook Page demographic data was retired by Meta in 2024 (Graph API v18+). Instagram demographics above are a reasonable proxy for your overall Meta audience.",
     "followerChurn": {
-      "gained": 266736,
+      "gained": 266855,
       "lost": null,
       "lostNote": "Facebook doesn't expose unfollow counts via the Graph API. We report gains only.",
-      "net": 266736
+      "net": 266855
     },
     "actionFunnel": {
-      "pageViews": 1269,
+      "pageViews": 1270,
       "ctaClicks": 0,
       "note": "Facebook Page view / CTA click data may be unavailable if your Page hasn't enabled Professional Dashboard analytics."
     },
@@ -473,8 +455,8 @@
       },
       {
         "format": "Photo",
-        "count": 2,
-        "avgEngagement": 2,
+        "count": 1,
+        "avgEngagement": 3,
         "avgReach": 0,
         "avgViews": 0
       }
@@ -512,7 +494,7 @@
         ],
         [
           null,
-          10,
+          11,
           null,
           null,
           null,
@@ -552,7 +534,7 @@
           null,
           null,
           null,
-          1,
+          2,
           232,
           null,
           null,
@@ -610,7 +592,7 @@
           null,
           1,
           3,
-          183,
+          243,
           15,
           18
         ],
@@ -656,7 +638,7 @@
           null,
           null,
           null,
-          62,
+          58,
           3,
           null,
           null,
@@ -676,12 +658,12 @@
         "Fri",
         "Sat"
       ],
-      "sampleSize": 49,
+      "sampleSize": 47,
       "note": "Best time computed from historical post engagement (UTC hours; frontend converts to CT)."
     },
     "stories": null,
     "reactionBreakdown": {
-      "like": 20,
+      "like": 21,
       "love": 3,
       "haha": 0,
       "wow": 0,
@@ -850,18 +832,18 @@
       {
         "label": "Videos Posted",
         "value": 6,
-        "delta": 2
+        "delta": 1
       },
       {
         "label": "Total Views",
-        "value": 1347,
-        "delta": -10.5,
+        "value": 988,
+        "delta": -49.3,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 15,
-        "delta": -50,
+        "value": 10,
+        "delta": -73,
         "deltaSuffix": "%"
       }
     ],
@@ -883,26 +865,6 @@
     },
     "topPosts": [
       {
-        "id": "NmRLsQFug8Y",
-        "title": "Errorless Tasks",
-        "date": "Dec 17",
-        "timestamp": "2026-12-17T17:15:11Z",
-        "format": "Short",
-        "length": "0:08",
-        "durationSec": 8,
-        "views": 442,
-        "likes": 7,
-        "comments": 0,
-        "engagements": 7,
-        "watchMinutes": null,
-        "watchTimeMinutes": null,
-        "averageViewDurationSec": null,
-        "averageViewPercentage": null,
-        "subscribersGained": null,
-        "url": "https://www.youtube.com/watch?v=NmRLsQFug8Y",
-        "thumbnail": "https://i.ytimg.com/vi/NmRLsQFug8Y/hqdefault.jpg"
-      },
-      {
         "id": "CnfLiTk1ngk",
         "title": "Independent Work Task Ideas",
         "date": "Dec 22",
@@ -910,7 +872,7 @@
         "format": "Short",
         "length": "0:21",
         "durationSec": 21,
-        "views": 271,
+        "views": 299,
         "likes": 3,
         "comments": 0,
         "engagements": 3,
@@ -923,6 +885,26 @@
         "thumbnail": "https://i.ytimg.com/vi/CnfLiTk1ngk/hqdefault.jpg"
       },
       {
+        "id": "y8nfQT06ujY",
+        "title": "Digital Matching Weekly Workbooks",
+        "date": "Dec 24",
+        "timestamp": "2026-12-24T17:15:38Z",
+        "format": "Short",
+        "length": "0:29",
+        "durationSec": 29,
+        "views": 33,
+        "likes": 2,
+        "comments": 0,
+        "engagements": 2,
+        "watchMinutes": null,
+        "watchTimeMinutes": null,
+        "averageViewDurationSec": null,
+        "averageViewPercentage": null,
+        "subscribersGained": null,
+        "url": "https://www.youtube.com/watch?v=y8nfQT06ujY",
+        "thumbnail": "https://i.ytimg.com/vi/y8nfQT06ujY/hqdefault.jpg"
+      },
+      {
         "id": "qSsr8DEvOPc",
         "title": "Prompt Fading Adapted Books",
         "date": "Dec 23",
@@ -930,7 +912,7 @@
         "format": "Short",
         "length": "0:57",
         "durationSec": 57,
-        "views": 48,
+        "views": 63,
         "likes": 2,
         "comments": 0,
         "engagements": 2,
@@ -950,7 +932,7 @@
         "format": "Short",
         "length": "0:08",
         "durationSec": 8,
-        "views": 300,
+        "views": 302,
         "likes": 1,
         "comments": 0,
         "engagements": 1,
@@ -970,7 +952,7 @@
         "format": "Short",
         "length": "0:17",
         "durationSec": 17,
-        "views": 126,
+        "views": 130,
         "likes": 1,
         "comments": 0,
         "engagements": 1,
@@ -990,7 +972,7 @@
         "format": "Short",
         "length": "0:45",
         "durationSec": 45,
-        "views": 160,
+        "views": 161,
         "likes": 1,
         "comments": 0,
         "engagements": 1,
@@ -1008,20 +990,20 @@
         "headline": "Audience is growing",
         "bullets": [
           "<strong>100 net new followers</strong> this week.",
-          "Top post: \"<strong>Errorless Tasks</strong>\" (Short) drove the most engagement."
+          "Top post: \"<strong>Independent Work Task Ideas</strong>\" (Short) drove the most engagement."
         ]
       },
       "pivot": {
         "headline": "Engagement dipped week-over-week",
         "bullets": [
-          "Total engagement down <strong>64%</strong>. Investigate posting cadence and formats."
+          "Total engagement down <strong>80%</strong>. Investigate posting cadence and formats."
         ]
       },
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 26 engagements per post, <strong>189% above</strong> the next format.",
-          "Schedule your next post for <strong>Wed around 8 AM CT</strong> — historically your highest-engagement window (avg 56 engagements)."
+          "More <strong>Video</strong> content — averaged 22 engagements per post, <strong>144% above</strong> the next format.",
+          "Schedule your next post for <strong>Wed around 2 PM CT</strong> — historically your highest-engagement window (avg 35 engagements)."
         ]
       }
     },
@@ -1032,25 +1014,25 @@
     "formatPerformance": [
       {
         "format": "Video",
-        "count": 9,
-        "avgEngagement": 26,
-        "avgReach": 1140,
-        "avgViews": 1140,
+        "count": 8,
+        "avgEngagement": 22,
+        "avgReach": 973,
+        "avgViews": 973,
         "avgWatchMinutes": null
       },
       {
         "format": "Short",
-        "count": 41,
+        "count": 42,
         "avgEngagement": 9,
-        "avgReach": 649,
-        "avgViews": 649,
+        "avgReach": 638,
+        "avgViews": 638,
         "avgWatchMinutes": null
       }
     ],
     "bestTimeToPost": {
       "topDay": "Wed",
-      "topHour": 13,
-      "topAvgEng": 56,
+      "topHour": 19,
+      "topAvgEng": 35,
       "heatmap": [
         [
           null,
@@ -1144,7 +1126,7 @@
           null,
           null,
           null,
-          56,
+          null,
           null,
           16,
           15,
@@ -1174,7 +1156,7 @@
           null,
           7,
           22,
-          13,
+          10,
           null,
           null,
           null,
