@@ -1,32 +1,32 @@
 {
   "meta": {
-    "week": "2026-12-24/2026-12-30",
-    "weekLabel": "Dec 24 – Dec 30, 2026",
-    "generatedAt": "2026-12-31T11:54:31.520Z",
+    "week": "2026-12-25/2026-12-31",
+    "weekLabel": "Dec 25 – Dec 31, 2026",
+    "generatedAt": "2027-01-01T12:13:23.977Z",
     "source": "meta-graph-api + youtube-data+analytics-api + apify",
     "windowType": "trailing-7-days"
   },
   "overview": {
     "totals": {
-      "followers": 502172,
-      "followersDelta": 186,
-      "engagements": 276,
-      "engagementsDeltaPct": 573.2,
-      "posts": 5,
-      "postsDelta": -6,
+      "followers": 502458,
+      "followersDelta": 423,
+      "engagements": 853,
+      "engagementsDeltaPct": 2205.4,
+      "posts": 6,
+      "postsDelta": -4,
       "topPlatform": "Facebook"
     },
     "platformSummary": [
       {
         "name": "Instagram",
-        "followers": 137319,
+        "followers": 137351,
         "followersDelta": 0,
         "topFormat": "—"
       },
       {
         "name": "Facebook",
-        "followers": 38353,
-        "followersDelta": 186,
+        "followers": 38407,
+        "followersDelta": 223,
         "topFormat": "Video"
       },
       {
@@ -37,8 +37,8 @@
       },
       {
         "name": "Tiktok",
-        "followers": 56800,
-        "followersDelta": 0,
+        "followers": 57000,
+        "followersDelta": 200,
         "topFormat": "—"
       },
       {
@@ -58,10 +58,10 @@
       ],
       "data": [
         0,
-        269,
+        470,
         0,
-        0,
-        7
+        379,
+        4
       ],
       "colors": [
         "#E4405F",
@@ -80,16 +80,16 @@
         {
           "label": "Instagram",
           "data": [
-            137319,
-            137319
+            137351,
+            137351
           ],
           "color": "#E4405F"
         },
         {
           "label": "Facebook",
           "data": [
-            38167,
-            38353
+            38184,
+            38407
           ],
           "color": "#1877F2"
         },
@@ -105,7 +105,7 @@
           "label": "Tiktok",
           "data": [
             56800,
-            56800
+            57000
           ],
           "color": "#111"
         },
@@ -126,7 +126,15 @@
         "date": "Dec 28",
         "format": "Video",
         "views": 0,
-        "engagements": 253
+        "engagements": 277
+      },
+      {
+        "title": "Coming back from winter break means getting back into routines, revisiting expec",
+        "platform": "Facebook",
+        "date": "Dec 31",
+        "format": "Photo",
+        "views": 0,
+        "engagements": 175
       },
       {
         "title": "Make positive peer interactions more accessible with editable COMPLIMENT strips ",
@@ -137,20 +145,12 @@
         "engagements": 14
       },
       {
-        "title": "Curriculum Access",
-        "platform": "Youtube",
-        "date": "Dec 25",
-        "format": "Short",
-        "views": 117,
-        "engagements": 4
-      },
-      {
-        "title": "Digital Matching Weekly Workbooks",
-        "platform": "Youtube",
-        "date": "Dec 24",
-        "format": "Short",
-        "views": 100,
-        "engagements": 3
+        "title": "The step before the direction that’s easy to skip 👀 \n\nWatch to the end and try ",
+        "platform": "Tiktok",
+        "date": "Dec 28",
+        "format": "0:50",
+        "views": 379,
+        "engagements": 8
       },
       {
         "title": "A set of 12 CORE vocabulary boards, now with a digital version and voice output,",
@@ -158,7 +158,15 @@
         "date": "Dec 30",
         "format": "Photo",
         "views": 0,
-        "engagements": 2
+        "engagements": 4
+      },
+      {
+        "title": "Curriculum Access",
+        "platform": "Youtube",
+        "date": "Dec 25",
+        "format": "Short",
+        "views": 122,
+        "engagements": 4
       }
     ],
     "insights": {
@@ -166,7 +174,7 @@
         "headline": "Pinterest is leading growth",
         "bullets": [
           "<strong>Pinterest</strong> added 215,000 followers — our fastest grower this week.",
-          "<strong>Video</strong> is the highest-engaging format this week across all platforms."
+          "<strong>0:50</strong> is the highest-engaging format this week across all platforms."
         ]
       },
       "pivot": {
@@ -179,7 +187,7 @@
         "headline": "Next 2 weeks — cross-platform priorities",
         "bullets": [
           "Double down on <strong>Pinterest</strong> — ride the wave.",
-          "Produce more <strong>Video</strong> content across platforms.",
+          "Produce more <strong>0:50</strong> content across platforms.",
           "Cross-promote top-performing content between platforms (e.g., TikTok → Reel → Short)."
         ]
       }
@@ -189,7 +197,7 @@
     "kpis": [
       {
         "label": "Followers",
-        "value": 137319,
+        "value": 137351,
         "delta": 0
       },
       {
@@ -219,8 +227,8 @@
         {
           "label": "Followers",
           "data": [
-            137319,
-            137319
+            137351,
+            137351
           ],
           "color": "#E4405F"
         }
@@ -256,30 +264,30 @@
     "trafficSources": null,
     "deviceTypes": null,
     "watchTime": null,
-    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Thursday, 31-Dec-26 03:54:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAGYaq9dz1URg4gpOAPRrcl\"}}"
+    "_error": "[ig/me] 400 Bad Request — {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 19-Jun-26 14:46:12 PDT. The current time is Friday, 01-Jan-27 04:08:07 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADVFIakotJ2nj_OSWK0TPYk\"}}"
   },
   "facebook": {
     "kpis": [
       {
         "label": "Followers",
-        "value": 38353,
-        "delta": 186
+        "value": 38407,
+        "delta": 223
       },
       {
         "label": "Posts This Week",
-        "value": 3,
-        "delta": -2
+        "value": 4,
+        "delta": 0
       },
       {
         "label": "Total Reactions",
-        "value": 84,
-        "delta": 265.2,
+        "value": 150,
+        "delta": 525,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Shares",
-        "value": 14,
-        "delta": 366.7,
+        "value": 35,
+        "delta": 1066.7,
         "deltaSuffix": "%"
       }
     ],
@@ -292,8 +300,8 @@
         {
           "label": "Followers",
           "data": [
-            38167,
-            38353
+            38184,
+            38407
           ],
           "color": "#1877F2"
         }
@@ -304,18 +312,35 @@
         "title": "VISUAl to grab yours! Monday morning circle time, and you ask, “What did you do ",
         "date": "Dec 28",
         "format": "Video",
-        "reactions": 73,
-        "comments": 169,
+        "reactions": 85,
+        "comments": 181,
         "shares": 11,
         "reactionBreakdown": {
-          "like": 65,
-          "love": 8,
+          "like": 76,
+          "love": 9,
           "haha": 0,
           "wow": 0,
           "sad": 0,
           "angry": 0
         },
-        "engagements": 253
+        "engagements": 277
+      },
+      {
+        "title": "Coming back from winter break means getting back into routines, revisiting expec",
+        "date": "Dec 31",
+        "format": "Photo",
+        "reactions": 52,
+        "comments": 102,
+        "shares": 21,
+        "reactionBreakdown": {
+          "like": 47,
+          "love": 5,
+          "haha": 0,
+          "wow": 0,
+          "sad": 0,
+          "angry": 0
+        },
+        "engagements": 175
       },
       {
         "title": "Make positive peer interactions more accessible with editable COMPLIMENT strips ",
@@ -338,39 +363,39 @@
         "title": "A set of 12 CORE vocabulary boards, now with a digital version and voice output,",
         "date": "Dec 30",
         "format": "Photo",
-        "reactions": 2,
+        "reactions": 4,
         "comments": 0,
         "shares": 0,
         "reactionBreakdown": {
-          "like": 2,
+          "like": 4,
           "love": 0,
           "haha": 0,
           "wow": 0,
           "sad": 0,
           "angry": 0
         },
-        "engagements": 2
+        "engagements": 4
       }
     ],
     "insights": {
       "working": {
         "headline": "Audience is growing",
         "bullets": [
-          "<strong>186 net new followers</strong> this week.",
+          "<strong>223 net new followers</strong> this week.",
           "Top post: \"<strong>VISUAl to grab yours! Monday morning circle time, and you ask, “What did you do </strong>\" (Video) drove the most engagement.",
-          "Engagement volume up <strong>935%</strong> vs last week — momentum building."
+          "Engagement volume up <strong>1641%</strong> vs last week — momentum building."
         ]
       },
       "pivot": {
         "headline": "Small tweaks to try",
         "bullets": [
-          "One post drove 94% of this week's engagement — concentration risk. Spread the bets."
+          "One post drove 59% of this week's engagement — concentration risk. Spread the bets."
         ]
       },
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
-          "More <strong>Video</strong> content — averaged 253 engagements per post, <strong>3063% above</strong> the next format.",
+          "More <strong>Video</strong> content — averaged 277 engagements per post, <strong>333% above</strong> the next format.",
           "Schedule your next post for <strong>Wed around 12 PM CT</strong> — historically your highest-engagement window (avg 287 engagements)."
         ]
       }
@@ -378,13 +403,13 @@
     "demographics": null,
     "demographicsNote": "Facebook Page demographic data was retired by Meta in 2024 (Graph API v18+). Instagram demographics above are a reasonable proxy for your overall Meta audience.",
     "followerChurn": {
-      "gained": 267782,
+      "gained": 267998,
       "lost": null,
       "lostNote": "Facebook doesn't expose unfollow counts via the Graph API. We report gains only.",
-      "net": 267782
+      "net": 267998
     },
     "actionFunnel": {
-      "pageViews": 1974,
+      "pageViews": 2139,
       "ctaClicks": 0,
       "note": "Facebook Page view / CTA click data may be unavailable if your Page hasn't enabled Professional Dashboard analytics."
     },
@@ -392,14 +417,14 @@
       {
         "format": "Video",
         "count": 1,
-        "avgEngagement": 253,
+        "avgEngagement": 277,
         "avgReach": 0,
         "avgViews": 0
       },
       {
         "format": "Photo",
-        "count": 2,
-        "avgEngagement": 8,
+        "count": 3,
+        "avgEngagement": 64,
         "avgReach": 0,
         "avgViews": 0
       }
@@ -438,7 +463,7 @@
         [
           null,
           11,
-          253,
+          277,
           null,
           null,
           null,
@@ -485,7 +510,7 @@
           3,
           3,
           null,
-          27
+          29
         ],
         [
           null,
@@ -503,7 +528,7 @@
           null,
           null,
           null,
-          2,
+          4,
           null,
           287,
           0,
@@ -514,6 +539,7 @@
           95
         ],
         [
+          175,
           null,
           null,
           null,
@@ -526,8 +552,7 @@
           null,
           null,
           null,
-          null,
-          11,
+          14,
           null,
           null,
           null,
@@ -535,7 +560,7 @@
           null,
           1,
           3,
-          251,
+          196,
           16,
           18
         ],
@@ -601,13 +626,13 @@
         "Fri",
         "Sat"
       ],
-      "sampleSize": 47,
+      "sampleSize": 46,
       "note": "Best time computed from historical post engagement (UTC hours; frontend converts to CT)."
     },
     "stories": null,
     "reactionBreakdown": {
-      "like": 75,
-      "love": 9,
+      "like": 135,
+      "love": 15,
       "haha": 0,
       "wow": 0,
       "sad": 0,
@@ -695,23 +720,23 @@
     "kpis": [
       {
         "label": "Followers",
-        "value": 56800,
-        "delta": 0
+        "value": 57000,
+        "delta": 200
       },
       {
         "label": "Videos Posted",
-        "value": 0,
-        "delta": 0
+        "value": 1,
+        "delta": 1
       },
       {
         "label": "Total Views",
-        "value": 0,
+        "value": 379,
         "delta": null,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 0,
+        "value": 8,
         "delta": null,
         "deltaSuffix": "%"
       }
@@ -726,17 +751,30 @@
           "label": "Followers",
           "data": [
             56800,
-            56800
+            57000
           ],
           "color": "#111"
         }
       ]
     },
-    "topPosts": [],
+    "topPosts": [
+      {
+        "title": "The step before the direction that’s easy to skip 👀 \n\nWatch to the end and try ",
+        "date": "Dec 28",
+        "length": "0:50",
+        "views": 379,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0
+      }
+    ],
     "insights": {
       "working": {
-        "headline": "Steady engagement this week",
-        "bullets": []
+        "headline": "Audience is growing",
+        "bullets": [
+          "<strong>200 net new followers</strong> this week.",
+          "Top post: \"<strong>The step before the direction that’s easy to skip 👀 \n\nWatch to the end and try </strong>\" (0:50) drove the most engagement."
+        ]
       },
       "pivot": {
         "headline": "Small tweaks to try",
@@ -747,6 +785,7 @@
       "postMore": {
         "headline": "Next 2 weeks",
         "bullets": [
+          "More <strong>0:50</strong> content — highest engagement this week.",
           "Mix in a fresh format to test audience response."
         ]
       }
@@ -762,7 +801,7 @@
     "trafficSources": null,
     "deviceTypes": null,
     "watchTime": null,
-    "_error": "Your remaining usage of $0.130696 this billing cycle isn't enough for this run. Increase your limit by upgrading to a paid plan at https://console.apify.com/billing/subscription"
+    "_error": null
   },
   "youtube": {
     "kpis": [
@@ -773,19 +812,19 @@
       },
       {
         "label": "Videos Posted",
-        "value": 2,
-        "delta": -4
+        "value": 1,
+        "delta": -5
       },
       {
         "label": "Total Views",
-        "value": 217,
-        "delta": -83.9,
+        "value": 122,
+        "delta": -87.7,
         "deltaSuffix": "%"
       },
       {
         "label": "Total Likes",
-        "value": 7,
-        "delta": -53.3,
+        "value": 4,
+        "delta": -60,
         "deltaSuffix": "%"
       }
     ],
@@ -814,7 +853,7 @@
         "format": "Short",
         "length": "0:30",
         "durationSec": 30,
-        "views": 117,
+        "views": 122,
         "likes": 4,
         "comments": 0,
         "engagements": 4,
@@ -825,26 +864,6 @@
         "subscribersGained": null,
         "url": "https://www.youtube.com/watch?v=pcNA5ErL30w",
         "thumbnail": "https://i.ytimg.com/vi/pcNA5ErL30w/hqdefault.jpg"
-      },
-      {
-        "id": "y8nfQT06ujY",
-        "title": "Digital Matching Weekly Workbooks",
-        "date": "Dec 24",
-        "timestamp": "2026-12-24T17:15:38Z",
-        "format": "Short",
-        "length": "0:29",
-        "durationSec": 29,
-        "views": 100,
-        "likes": 3,
-        "comments": 0,
-        "engagements": 3,
-        "watchMinutes": null,
-        "watchTimeMinutes": null,
-        "averageViewDurationSec": null,
-        "averageViewPercentage": null,
-        "subscribersGained": null,
-        "url": "https://www.youtube.com/watch?v=y8nfQT06ujY",
-        "thumbnail": "https://i.ytimg.com/vi/y8nfQT06ujY/hqdefault.jpg"
       }
     ],
     "insights": {
@@ -857,9 +876,9 @@
       "pivot": {
         "headline": "Engagement dipped week-over-week",
         "bullets": [
-          "Total engagement down <strong>53%</strong>. Investigate posting cadence and formats.",
-          "Posting cadence dropped to <strong>2</strong> posts (from 6). Restore volume with evergreen re-posts.",
-          "One post drove 57% of this week's engagement — concentration risk. Spread the bets."
+          "Total engagement down <strong>60%</strong>. Investigate posting cadence and formats.",
+          "Posting cadence dropped to <strong>1</strong> posts (from 6). Restore volume with evergreen re-posts.",
+          "One post drove 100% of this week's engagement — concentration risk. Spread the bets."
         ]
       },
       "postMore": {
@@ -879,16 +898,16 @@
         "format": "Video",
         "count": 8,
         "avgEngagement": 22,
-        "avgReach": 989,
-        "avgViews": 989,
+        "avgReach": 990,
+        "avgViews": 990,
         "avgWatchMinutes": null
       },
       {
         "format": "Short",
         "count": 42,
         "avgEngagement": 9,
-        "avgReach": 628,
-        "avgViews": 628,
+        "avgReach": 630,
+        "avgViews": 630,
         "avgWatchMinutes": null
       }
     ],
